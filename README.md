@@ -10,7 +10,7 @@ The main goal of this portfolio is to showcase my analytical skills, workflow, a
 
 ## Tools & Technologies
 
-- SQL
+- SQL (GoogleSQL)
 - R (tidyverse, readxl, ggplot2, ggrepel)
 - Tableau Public
 - Excel
